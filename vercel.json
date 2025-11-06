@@ -1,0 +1,25 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "ganeshswagruhafoods.com"
+        }
+      ],
+      "destination": "https://www.ganeshswagruhafoods.com/:path*",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap.xml"
+    },
+    {
+      "source": "/((?!sitemap\\.xml).*)",
+      "destination": "/"
+    }
+  ]
+}
